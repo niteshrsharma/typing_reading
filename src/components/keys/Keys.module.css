@@ -1,0 +1,33 @@
+.handsRoot {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 260px;
+  pointer-events: none;
+}
+
+.leftHand {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 20px;
+}
+
+.rightHand {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding: 20px;
+}
+
+.leftHand svg,
+.rightHand svg {
+  opacity: 0.85;
+}
+
+@media (max-width: 495px) {
+  .handsRoot {
+    display: none;
+  }
+}
